@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=CoreScope
+Comment=Watch CPU, memory, network and processes
+Exec=corescope
+Icon=corescope
+Terminal=true
+Categories=System;Monitor;
