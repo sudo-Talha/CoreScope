@@ -16,7 +16,7 @@ cat > "$ROOT/DEBIAN/control" <<CONTROL
 Package: corescope
 Version: $VERSION
 Architecture: all
-Maintainer: M. Talha <sude-Talha@users.noreply.github.com>
+Maintainer: M. Talha <sudo-Talha@users.noreply.github.com>
 Depends: python3 (>= 3.8), python3-psutil
 Section: utils
 Priority: optional
