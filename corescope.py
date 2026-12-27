@@ -8,7 +8,6 @@ import platform
 import psutil
 import socket
 import time
-from dataclasses import dataclass
 from dataclasses import dataclass, field
 
 __version__ = "0.1.0"
