@@ -10,7 +10,7 @@ import socket
 import time
 from dataclasses import dataclass, field
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 @dataclass
 class Proc:
