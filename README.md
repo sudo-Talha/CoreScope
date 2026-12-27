@@ -6,8 +6,8 @@
 
 **See what your computer is doing, right in your terminal.**
 
-[![Tests](https://github.com/sude-Talha/CoreScope/actions/workflows/tests.yml/badge.svg)](https://github.com/sude-Talha/CoreScope/actions/workflows/tests.yml)
-[![Release](https://img.shields.io/github/v/release/sude-Talha/CoreScope)](https://github.com/sude-Talha/CoreScope/releases/latest)
+[![Tests](https://github.com/sudo-Talha/CoreScope/actions/workflows/tests.yml/badge.svg)](https://github.com/sudo-Talha/CoreScope/actions/workflows/tests.yml)
+[![Release](https://img.shields.io/github/v/release/sudo-Talha/CoreScope)](https://github.com/sudo-Talha/CoreScope/releases/latest)
 ![Python](https://img.shields.io/badge/python-3.8%2B-blue)
 ![Platform](https://img.shields.io/badge/platform-Ubuntu%20%7C%20Debian-orange)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
@@ -29,7 +29,7 @@ Sensor readings appear only where your system reports them.
 
 ## 📦 Install
 
-1. Download the `.deb` file from the [latest release](https://github.com/sude-Talha/CoreScope/releases/latest).
+1. Download the `.deb` file from the [latest release](https://github.com/sudo-Talha/CoreScope/releases/latest).
 2. Install it from the folder you saved it in:
 
 ```bash
